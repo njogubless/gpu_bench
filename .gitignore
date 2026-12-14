@@ -1,0 +1,4 @@
+gpubench
+/bin/
+*.json.tmp
+results*.json
